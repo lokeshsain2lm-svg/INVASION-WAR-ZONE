@@ -1,24 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>INVASION: WAR ZONE</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#101820;color:white;font-family:Arial;text-align:center}
-h1{color:#ffb000;margin:12px 0}
-#info{font-size:18px;margin:10px}
-canvas{background:#263b32;border:3px solid #ffb000;width:95vw;max-width:600px;display:block;margin:auto;touch-action:none}
-.controls{margin:12px auto;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-button{background:#ffb000;color:#111;border:0;border-radius:10px;padding:15px 22px;font-size:18px;font-weight:bold}
+body{
+ margin:0;background:#10151d;color:white;
+ font-family:Arial,sans-serif;text-align:center;
+}
+h1{color:#ffb52e;margin:15px 5px}
+#stats{font-size:18px;margin:12px}
+canvas{
+ display:block;width:95%;max-width:600px;height:auto;
+ margin:auto;background:#243b32;
+ border:3px solid #ffb52e;border-radius:8px;
+ touch-action:none;
+}
+.controls{
+ display:flex;justify-content:center;gap:10px;
+ flex-wrap:wrap;margin:15px auto;
+}
+button{
+ border:0;border-radius:10px;padding:14px 20px;
+ background:#ffb52e;color:#111;font-size:18px;
+ font-weight:bold;touch-action:none;
+}
 #fire{background:#e53935;color:white}
+#message{min-height:24px;color:#ffcf62}
 </style>
 </head>
 <body>
-<h1>INVASION: WAR ZONE</h1>
-<div id="info">❤️ Health: <span id="health">100</span> | Score: <span id="score">0</span></div>
-<canvas id="game" width="600" height="400"></canvas>
-<div class="controls">
-<button data-key="up">▲</button>
-<button data-key="left">◀</b
+<h1>⚔️ INVASION: WAR ZONE</h1>
+<div id="stats">
+ ❤️ Health: <span id="health">100</span>
+ | 🏆 Score: <span id="score">0</span>
+</
