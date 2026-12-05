@@ -2,41 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>INVASION: WAR ZONE</title>
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;background:#101820;color:white;
- font-family:Arial;text-align:center;
-}
-header{padding:14px;background:#172b24}
-h2{color:#65ff91;margin:5px}
-#info{padding:10px;font-size:18px}
-canvas{
- display:block;width:100%;max-width:700px;
- margin:auto;background:#315b36;
- border:3px solid #65ff91;
- touch-action:none;
-}
-.controls{
- display:flex;justify-content:space-around;
- align-items:center;gap:8px;padding:15px;
- max-width:700px;margin:auto;
-}
-.pad{display:grid;grid-template-columns:repeat(3,55px);gap:5px}
-button{
- background:#168b49;color:white;border:0;
- border-radius:12px;padding:16px;
- font-size:18px;font-weight:bold;
- touch-action:none;
-}
-.fire{background:#c62828;padding:22px}
+body{margin:0;background:#101820;color:white;font-family:Arial;text-align:center}
+h1{color:#ffb000;margin:12px 0}
+#info{font-size:18px;margin:10px}
+canvas{background:#263b32;border:3px solid #ffb000;width:95vw;max-width:600px;display:block;margin:auto;touch-action:none}
+.controls{margin:12px auto;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+button{background:#ffb000;color:#111;border:0;border-radius:10px;padding:15px 22px;font-size:18px;font-weight:bold}
+#fire{background:#e53935;color:white}
 </style>
 </head>
 <body>
-<header>
-<h2>INVASION: WAR ZONE</h2>
-BATTLE ROYALE PROTOTYPE
-</header>
-<div id=
+<h1>INVASION: WAR ZONE</h1>
+<div id="info">❤️ Health: <span id="health">100</span> | Score: <span id="score">0</span></div>
+<canvas id="game" width="600" height="400"></canvas>
+<div class="controls">
+<button data-key="up">▲</button>
+<button data-key="left">◀</b
